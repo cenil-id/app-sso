@@ -3,7 +3,7 @@
    Klien  (appSso.server, mis. akademi/niaga): hanya menukar kode SSO dengan token.
    Muat SETELAH semua skrip kit. */
 (function () {
-    var API = window.SSO_API || 'https://sso-api.GANTI-SUBDOMAIN.workers.dev';
+    var API = window.SSO_API || 'https://api.cenil.id';
     var S = auth.sso;
 
     function token() { try { return localStorage.getItem('sso.token') || ''; } catch (e) { return ''; } }
