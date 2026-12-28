@@ -77,8 +77,8 @@ var profilPublik = {
 // SSO: slug terdaftar -> aplikasi. Alamat login: ?auth/login/<slug>. app = kode di tabel aplikasi.
 var appSso = {
   "klien": {
-    "akademi": {"app": "LMS", "url": "https://akademi.donat.id/"},
-    "niaga": {"app": "NIAGA", "url": "https://niaga.donat.id/"}
+    "akademi": {"app": "LMS", "url": "https://akademi.cenil.id/"},
+    "niaga": {"app": "NIAGA", "url": "https://niaga.cenil.id/"}
   },
   "tunggu": 600000,
   "umur": 60000
