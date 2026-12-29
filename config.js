@@ -1,5 +1,8 @@
 /* Konfigurasi DonatJS SSO (data saja): portal satu pintu untuk aplikasi lembaga.
    appAkses = peran, menu per peran, kepemilikan data, delegasi. */
+// backend: DonatJS API (dibaca api.js)
+var appApi = {"url": "https://api.cenil.id", "db": "sso"};
+
 var appInfo = {
   "nama": "DonatJS SSO",
   "organisasi": "DonatJS SSO",
@@ -74,11 +77,11 @@ var profilPublik = {
   "rincian": {}
 };
 
-// SSO: slug terdaftar -> aplikasi. Alamat login: ?auth/login/<slug>. app = kode di tabel aplikasi.
+// SSO: slug terdaftar -> aplikasi. Alamat login: ?auth/login/<slug>. slug = app = kode di tabel aplikasi = nama database.
 var appSso = {
   "klien": {
-    "akademi": {"app": "LMS", "url": "https://akademi.cenil.id/"},
-    "niaga": {"app": "NIAGA", "url": "https://niaga.cenil.id/"}
+    "akademi": {"app": "akademi", "url": "https://akademi.cenil.id/"},
+    "niaga": {"app": "niaga", "url": "https://niaga.cenil.id/"}
   },
   "tunggu": 600000,
   "umur": 60000
@@ -117,7 +120,7 @@ var appBeranda = {
   "bar": {"judul": "Akses per Aplikasi", "tb": "aplikasi", "per": "nama", "jumlah": "#n_akses", "bagi": 1, "satuan": "akses"},
   "terbaru": {"tb": "akses", "tgl": "tgl", "kolom": ["tgl", "pengguna_id", "aplikasi_id", "status"]},
   "alur": {"judul": "Satu akun untuk semua aplikasi", "teks": "Masuk sekali, lalu buka aplikasi dari portal.",
-    "langkah": [["Masuk", "Gunakan akun lembaga."], ["Minta", "Kirim permintaan akses lewat Pesan."], ["Disetujui", "Admin mencatat dan mengaktifkan akses."], ["Buka", "Pilih aplikasi di portal."]]},
+    "langkah": [["Masuk", "Gunakan akun lembaga."], ["Minta", "Hubungi admin lembaga."], ["Disetujui", "Admin mencatat dan mengaktifkan akses."], ["Buka", "Pilih aplikasi di portal."]]},
   "peran": {
     "tamu": {"slides": [{"kelas": "v0", "gen": "perpustakaan/1/scene", "art": "check", "judul": "Satu akun, semua aplikasi", "teks": "Masuk ke portal untuk membuka layanan lembaga.", "tombol": []}],
       "kpi": []},

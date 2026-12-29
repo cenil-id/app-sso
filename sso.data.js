@@ -1,4 +1,4 @@
-// sso.data.js - skema tabel portal. Isi data dimuat dari backend oleh api.js.
+// sso.data.js - skema tabel portal. Isi data dimuat dari API oleh api.js.
 var datasetVersi = "2026-12-28a";
 
 var dataset = {
